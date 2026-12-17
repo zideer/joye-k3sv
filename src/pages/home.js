@@ -17,7 +17,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 大一班 · 毕业暑假</p>
-      <h1 class="hero__title">你好，六岁的<br /><span class="hero__name">第一个暑假。</span></h1>
+      <h1 class="hero__title">行李箱里，<br /><span class="hero__name">装着一瓶海。</span></h1>
       <p class="hero__subtitle">七月十日的早上，六根蜡烛排在蛋糕上，一根也没歪。这个暑假，蝉在六点准时上班，台风把雨横着甩在玻璃上；八月最后两周，佳宜和爸爸妈妈、刚大学毕业的舅舅一起去了威海——她第一次把脚放进海里，第一次赶海，第一次在成山头等太阳被海推上来。回家的时候，她的行李箱里有一瓶海。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从六岁生日读起</a>
