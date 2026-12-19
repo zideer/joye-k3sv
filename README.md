@@ -160,7 +160,7 @@ joye-k3sv/
 
 ### 插画
 
-已生成 WebP 插画：人物立绘 19 张、故事插画 20 张、场景插画 1 张。首页主视觉、章节封面等尚未生成，对应位置回退到 `public/images/placeholder.svg`。
+插画已全部就绪（共 66 张 WebP）：首页主视觉 1 张、章节封面 5 张、人物立绘 19 张、故事插画 20 张、场景插画 20 张、装饰插画 1 张。`public/images/placeholder.svg` 仅作为图片加载失败时的回退。
 
 图片统一存放于 `public/images/`，原始 PNG 放入 `raw-images/generated/` 后运行 `npm run images`，由 Sharp 按用途裁切压缩为 WebP：
 

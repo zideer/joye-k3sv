@@ -1,3 +1,4 @@
+import { getStoryById } from '../data/stories/index.js';
 import { storyCard } from '../components/story-card.js';
 import { asset } from '../utils/asset.js';
 import { escapeHTML } from '../utils/dom.js';

@@ -6,30 +6,33 @@ const root = process.cwd();
 const sourceDir = path.join(root, 'raw-images', 'generated');
 const outputRoot = path.join(root, 'public', 'images');
 
-const storyIds = Array.from({ length: 35 }, (_, index) => String(index + 1).padStart(2, '0'));
+const storyIds = Array.from({ length: 20 }, (_, index) => String(index + 1).padStart(2, '0'));
 const decorations = ['home'];
 const scenes = [
-  'classroom',
-  'rabbit-cage',
-  'playground',
-  'graduate-wall',
+  'summer-tree',
+  'tide-pool',
+  'sea-house',
+  'sea-first',
+  'sea-jar',
+  'school-desk',
+  'sea-rules',
+  'library',
+  'wutong-leaf',
+  'qixi-tide',
+  'summer-terms',
+  'sea-train',
+  'sea-island',
+  'rabbits-ice',
   'grandpa-balcony',
-  'graduation-stage',
-  'countdown',
-  'grandpa-sunflower',
-  'qingtuan',
-  'lixia',
-  'duanwu',
-  'spring-equinox',
-  'rabbits-sun',
-  'rabbits-name',
-  'rabbits-night',
-  'rabbits-day',
-  'rabbits-hand',
-  'rabbits-sick'
+  'rabbits-blackout',
+  'rabbits-guests',
+  'rabbits-sea',
+  'rabbits-september',
+  'rabbits-summer'
 ];
 const characters = [
   'joye',
+  'uncle',
   'zhenzhu',
   'naicha',
   'doudou',
